@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videos &amp; Animations</title>
+<style>
+:root{--bg:#14161a;--panel:#1d2026;--fg:#e8e6e1;--dim:#9a968e;--acc:#e8a33d;--bd:#333;--btn:#2b2f38}
+[data-theme=light]{--bg:#f0eee8;--panel:#fff;--fg:#2b2a27;--dim:#6f6b62;--acc:#c07d10;--bd:#d5d2ca;--btn:#eceae3}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.6 -apple-system,'Helvetica Neue',sans-serif;background:var(--bg);color:var(--fg);padding:18px}
+main{max-width:960px;margin:0 auto}
+h1{font-size:20px;margin:0 0 4px;display:flex;align-items:center;gap:12px}
+.sub{font-size:13px;color:var(--dim);margin:0 0 16px}
+#langbtn,#themebtn{background:var(--btn);color:var(--fg);border:1px solid var(--bd);border-radius:6px;padding:4px 12px;cursor:pointer;font-size:13px}
+#themebtn{margin-left:auto}
+.panel{background:var(--panel);border-radius:10px;padding:14px 16px;margin-bottom:14px}
+video{width:100%;height:auto;border-radius:8px;display:block;background:#000}
+a{color:var(--acc)}
+.links{font-size:14px;color:var(--dim)}
+</style>
+</head>
+<body>
+<main>
+<h1><span data-i18n="title">Videos &amp; Animations</span>
+<button id="themebtn" onclick="toggleTheme()">&#9788;</button>
+<button id="langbtn" onclick="toggleLang()">中文</button></h1>
+<p class="sub" data-i18n="sub">Animated explainers of our papers.</p>
+
+<h2 style="font-size:16px;margin:18px 0 8px" data-i18n="v1title">Explainer video (coming soon)</h2>
+
+<div class="panel">
+  <video controls preload="metadata" poster="placeholder_poster.png">
+    <source src="placeholder.mp4" type="video/mp4">
+  </video>
+</div>
+
+<div class="panel links">
+  <span data-i18n="links">The paper, code, and data will be linked here.</span>
+</div>
+
+<p class="links"><a href="../index.html" data-i18n="home">&larr; Home</a></p>
+</main>
+
+<script>
+function toggleTheme(){const h=document.documentElement;h.dataset.theme=h.dataset.theme==='light'?'':'light';try{localStorage.videotheme=h.dataset.theme;}catch(e){}}
+try{if(localStorage.videotheme)document.documentElement.dataset.theme=localStorage.videotheme;}catch(e){}
+const I18N={zh:{title:"视频与动画",sub:"我们论文的动画讲解。",v1title:"讲解视频（即将上线）",links:"论文、代码和数据的链接将在这里提供。",home:"← 返回主页"}};
+let L='en';
+function applyLang(){
+  document.getElementById('langbtn').textContent=L==='en'?'中文':'EN';
+  document.documentElement.lang=L==='zh'?'zh':'en';
+  document.querySelectorAll('[data-i18n]').forEach(e=>{
+    const k=e.getAttribute('data-i18n');
+    if(!e.hasAttribute('data-en'))e.setAttribute('data-en',e.innerHTML);
+    e.innerHTML=(L==='zh'&&I18N.zh[k])?I18N.zh[k]:e.getAttribute('data-en');});
+}
+function toggleLang(){L=L==='en'?'zh':'en';try{localStorage.videolang=L;}catch(e){}applyLang();}
+try{if(localStorage.videolang==='zh')L='zh';}catch(e){}
+applyLang();
+</script>
+</body>
+</html>
