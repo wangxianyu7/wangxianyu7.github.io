@@ -27,16 +27,17 @@ a{color:var(--acc)}
 <button id="langbtn" onclick="toggleLang()">中文</button></h1>
 <p class="sub" data-i18n="sub">Animated explainers of our papers.</p>
 
-<h2 style="font-size:16px;margin:18px 0 8px" data-i18n="v1title">Explainer video (coming soon)</h2>
+<h2 style="font-size:16px;margin:18px 0 8px" data-i18n="v1title">Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample</h2>
+<p class="sub" data-i18n="v1sub">An overview of the paper (5 min, narration with captions).</p>
 
 <div class="panel">
-  <video controls preload="metadata" poster="placeholder_poster.png">
-    <source src="placeholder.mp4" type="video/mp4">
+  <video controls preload="metadata" poster="gaia_dr4_obliquity_explainer_poster.jpg">
+    <source src="gaia_dr4_obliquity_explainer.mp4" type="video/mp4">
   </video>
 </div>
 
 <div class="panel links">
-  <span data-i18n="links">The paper, code, and data will be linked here.</span>
+  <span data-i18n="links">Paper: Wang (2026), submitted to ApJ Letters (arXiv link coming soon). Code and data: <a href="https://github.com/wangxianyu7/GaiaDR4GoldSampleStellarObliquity">GitHub</a>.</span>
 </div>
 
 <p class="links"><a href="../index.html" data-i18n="home">&larr; Home</a></p>
@@ -45,7 +46,7 @@ a{color:var(--acc)}
 <script>
 function toggleTheme(){const h=document.documentElement;h.dataset.theme=h.dataset.theme==='light'?'':'light';try{localStorage.videotheme=h.dataset.theme;}catch(e){}}
 try{if(localStorage.videotheme)document.documentElement.dataset.theme=localStorage.videotheme;}catch(e){}
-const I18N={zh:{title:"视频与动画",sub:"我们论文的动画讲解。",v1title:"讲解视频（即将上线）",links:"论文、代码和数据的链接将在这里提供。",home:"← 返回主页"}};
+const I18N={zh:{title:"视频与动画",sub:"我们论文的动画讲解。",v1title:"Gaia DR4 金样本中从巨行星到恒星伴星的恒星倾角",v1sub:"论文概览（约 5 分钟，带字幕旁白）。",links:"论文：Wang (2026)，已投稿 ApJ Letters（arXiv 链接即将提供）。代码与数据：<a href=\"https://github.com/wangxianyu7/GaiaDR4GoldSampleStellarObliquity\">GitHub</a>。",home:"← 返回主页"}};
 let L='en';
 function applyLang(){
   document.getElementById('langbtn').textContent=L==='en'?'中文':'EN';
