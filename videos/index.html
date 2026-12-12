@@ -19,9 +19,18 @@
         background-position: center;
         height: 300px;
         display: flex;
+        flex-direction: column;
         justify-content: center;
         align-items: center;
         text-align: center;
+      }
+      .banner .tagline {
+        font-size: 1.25rem;
+        font-style: italic;
+        color: rgba(255, 255, 255, 0.9);
+        text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+        margin: 12px 0 0;
+        padding: 0 5%;
       }
       .banner h1 {
         font-size: 3rem;
@@ -152,7 +161,7 @@
     </div>
   </nav>
 
-  <div class="banner"><h1 data-i18n="headline">Making Science Accessible</h1></div>
+  <div class="banner"><h1 data-i18n="headline">Making Science Accessible</h1><p class="tagline" data-i18n="tagline">Sharing not only what we discover, but also why we explore.</p></div>
 
   <div class="dark-section" id="gaia-dr4-obliquity">
     <h2>Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample</h2>
@@ -184,6 +193,7 @@
       var zh = {
         menu: "菜单",
         headline: "让科学触手可及",
+        tagline: "不仅分享我们的发现，也分享我们为何探索。",
         navResearch: "研究",
         navMentoring: "指导",
         navDataCode: "数据与代码",
