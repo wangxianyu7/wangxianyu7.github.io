@@ -18,6 +18,23 @@
         background-size: cover;
         background-position: center;
         height: 300px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+      .banner h1 {
+        font-size: 3rem;
+        font-weight: bold;
+        color: white;
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        margin: 0;
+        padding: 0 5%;
+      }
+      @media (max-width: 768px) {
+        .banner h1 {
+          font-size: 2.2rem;
+        }
       }
       a, a:visited {
         color: white;
@@ -135,16 +152,16 @@
     </div>
   </nav>
 
-  <div class="banner"></div>
+  <div class="banner"><h1 data-i18n="headline">Making Science Accessible</h1></div>
 
   <div class="dark-section" id="gaia-dr4-obliquity">
     <h2>Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample</h2>
     <p data-i18n="v1sub">An overview of the paper (about 7 minutes, narrated).</p>
-    <video controls preload="metadata" poster="gaia_dr4_obliquity_explainer_poster.jpg?v=20261212c">
-      <source src="gaia_dr4_obliquity_explainer.mp4?v=20261212c" type="video/mp4">
-      <track kind="subtitles" src="gaia_dr4_obliquity_explainer.en.vtt?v=20261212c" srclang="en" label="English">
-      <track kind="subtitles" src="gaia_dr4_obliquity_explainer.zh.vtt?v=20261212c" srclang="zh" label="中文">
-      <track kind="subtitles" src="gaia_dr4_obliquity_explainer.bi.vtt?v=20261212c" srclang="zh" label="English + 中文">
+    <video controls preload="metadata" poster="gaia_dr4_obliquity_explainer_poster.jpg?v=20261212d">
+      <source src="gaia_dr4_obliquity_explainer.mp4?v=20261212d" type="video/mp4">
+      <track kind="subtitles" src="gaia_dr4_obliquity_explainer.en.vtt?v=20261212d" srclang="en" label="English">
+      <track kind="subtitles" src="gaia_dr4_obliquity_explainer.zh.vtt?v=20261212d" srclang="zh" label="中文">
+      <track kind="subtitles" src="gaia_dr4_obliquity_explainer.bi.vtt?v=20261212d" srclang="zh" label="English + 中文">
     </video>
     <div class="subs"><span data-i18n="subslabel">Subtitles:</span>
       <button data-track="-1" class="on" data-i18n="off">Off</button>
@@ -166,6 +183,7 @@
       // English is read from the page; only the Chinese versions are kept here (as in asset/research.html).
       var zh = {
         menu: "菜单",
+        headline: "让科学触手可及",
         navResearch: "研究",
         navMentoring: "指导",
         navDataCode: "数据与代码",
