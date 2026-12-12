@@ -16,8 +16,12 @@ h1{font-size:20px;margin:0 0 4px;display:flex;align-items:center;gap:12px}
 #themebtn{margin-left:auto}
 .panel{background:var(--panel);border-radius:10px;padding:14px 16px;margin-bottom:14px}
 video{width:100%;height:auto;border-radius:8px;display:block;background:#000}
+video::cue{font-size:0.7em;line-height:1.25;background:rgba(0,0,0,0.6)}
 a{color:var(--acc)}
 .links{font-size:14px;color:var(--dim)}
+.subs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;font-size:13px;color:var(--dim)}
+.subs button{background:var(--btn);color:var(--fg);border:1px solid var(--bd);border-radius:6px;padding:3px 12px;cursor:pointer;font-size:13px}
+.subs button.on{background:var(--acc);border-color:var(--acc);color:#111}
 </style>
 </head>
 <body>
@@ -28,7 +32,7 @@ a{color:var(--acc)}
 <p class="sub" data-i18n="sub">Animated explainers of our papers.</p>
 
 <h2 style="font-size:16px;margin:18px 0 8px" data-i18n="v1title">Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample</h2>
-<p class="sub" data-i18n="v1sub">An overview of the paper (about 8 min, narrated). Subtitles in English, Chinese, or both can be turned on with the CC button of the player.</p>
+<p class="sub" data-i18n="v1sub">An overview of the paper (about 8 min, narrated).</p>
 
 <div class="panel">
   <video controls preload="metadata" poster="gaia_dr4_obliquity_explainer_poster.jpg">
@@ -37,6 +41,12 @@ a{color:var(--acc)}
     <track kind="subtitles" src="gaia_dr4_obliquity_explainer.zh.vtt" srclang="zh" label="中文">
     <track kind="subtitles" src="gaia_dr4_obliquity_explainer.bi.vtt" srclang="zh" label="English + 中文">
   </video>
+  <div class="subs"><span data-i18n="subslabel">Subtitles:</span>
+    <button data-track="-1" class="on" data-i18n="off">Off</button>
+    <button data-track="0">English</button>
+    <button data-track="1">中文</button>
+    <button data-track="2">English + 中文</button>
+    <span data-i18n="subshint">(also in the player's CC menu)</span></div>
 </div>
 
 <div class="panel links">
@@ -49,7 +59,7 @@ a{color:var(--acc)}
 <script>
 function toggleTheme(){const h=document.documentElement;h.dataset.theme=h.dataset.theme==='light'?'':'light';try{localStorage.videotheme=h.dataset.theme;}catch(e){}}
 try{if(localStorage.videotheme)document.documentElement.dataset.theme=localStorage.videotheme;}catch(e){}
-const I18N={zh:{title:"视频与动画",sub:"我们论文的动画讲解。",v1title:"Gaia DR4 金样本中从巨行星到恒星伴星的恒星倾角",v1sub:"论文概览（约 8 分钟，带旁白）。可通过播放器的 CC 按钮打开英文、中文或双语字幕。",links:"论文：Wang (2026)，已投稿 ApJ Letters（arXiv 链接即将提供）。代码与数据：<a href=\"https://github.com/wangxianyu7/GaiaDR4GoldSampleStellarObliquity\">GitHub</a>。",home:"← 返回主页"}};
+const I18N={zh:{title:"视频与动画",sub:"我们论文的动画讲解。",v1title:"Gaia DR4 金样本中从巨行星到恒星伴星的恒星倾角",v1sub:"论文概览（约 8 分钟，带旁白）。",subslabel:"字幕：",off:"关闭",subshint:"（也可在播放器的 CC 菜单中选择）",links:"论文：Wang (2026)，已投稿 ApJ Letters（arXiv 链接即将提供）。代码与数据：<a href=\"https://github.com/wangxianyu7/GaiaDR4GoldSampleStellarObliquity\">GitHub</a>。",home:"← 返回主页"}};
 let L='en';
 function applyLang(){
   document.getElementById('langbtn').textContent=L==='en'?'中文':'EN';
@@ -62,6 +72,12 @@ function applyLang(){
 function toggleLang(){L=L==='en'?'zh':'en';try{localStorage.videolang=L;}catch(e){}applyLang();}
 try{if(localStorage.videolang==='zh')L='zh';}catch(e){}
 applyLang();
+const vid=document.querySelector('video');
+function setSubs(k){[...vid.textTracks].forEach((t,i)=>{t.mode=i===k?'showing':'disabled';});
+  document.querySelectorAll('.subs button').forEach(b=>b.classList.toggle('on',+b.dataset.track===k));}
+document.querySelectorAll('.subs button').forEach(b=>b.addEventListener('click',()=>setSubs(+b.dataset.track)));
+vid.textTracks.addEventListener('change',()=>{const k=[...vid.textTracks].findIndex(t=>t.mode==='showing');
+  document.querySelectorAll('.subs button').forEach(b=>b.classList.toggle('on',+b.dataset.track===k));});
 </script>
 </body>
 </html>
