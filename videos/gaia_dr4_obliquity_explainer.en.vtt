@@ -109,566 +109,550 @@ Each gets its own disk and spin, unrelated
 to the orbit that binds them.
 
 28
-00:01:08.985 --> 00:01:10.986 line:96%,end
+00:01:08.985 --> 00:01:11.090 line:96%,end
 Companions born in a disk should be
 
 29
-00:01:10.986 --> 00:01:13.375 line:96%,end
+00:01:11.090 --> 00:01:13.603 line:96%,end
 aligned with their star, those born like
 
 30
-00:01:13.375 --> 00:01:14.542 line:96%,end
+00:01:13.603 --> 00:01:14.831 line:96%,end
 binaries need not be.
 
 31
-00:01:14.876 --> 00:01:17.210 line:96%,end
-A brown dwarf could be a failed planet or
+00:01:15.182 --> 00:01:17.696 line:96%,end
+So stellar obliquity across companion mass
 
 32
-00:01:17.210 --> 00:01:19.710 line:96%,end
-a failed star, and its mass looks the same
+00:01:17.696 --> 00:01:19.274 line:96%,end
+traces how companions form.
 
 33
-00:01:19.710 --> 00:01:20.322 line:96%,end
-either way.
-
-34
-00:01:21.570 --> 00:01:23.621 line:96%,end
-Where does disk formation end, and
-
-35
-00:01:23.621 --> 00:01:25.061 line:96%,end
-star-like formation begin?
-
-36
-00:01:25.394 --> 00:01:27.500 line:96%,end
-If we could measure stellar obliquity
-
-37
-00:01:27.500 --> 00:01:29.772 line:96%,end
-across companion mass, from planets to
-
-38
-00:01:29.772 --> 00:01:32.211 line:96%,end
-stars, the answer would show up where the
-
-39
-00:01:32.211 --> 00:01:33.097 line:96%,end
-alignment fades.
-
-40
-00:01:34.875 --> 00:01:37.163 line:96%,end
+00:01:21.125 --> 00:01:23.413 line:96%,end
 Close-in companions have been measured
 
-41
-00:01:37.163 --> 00:01:39.098 line:96%,end
+34
+00:01:23.413 --> 00:01:25.348 line:96%,end
 many times, mostly through the
 
-42
-00:01:39.098 --> 00:01:41.914 line:96%,end
+35
+00:01:25.348 --> 00:01:28.164 line:96%,end
 Rossiter-McLaughlin effect: as a companion
 
-43
-00:01:41.914 --> 00:01:44.436 line:96%,end
+36
+00:01:28.164 --> 00:01:30.686 line:96%,end
 transits, it hides parts of the rotating
 
-44
-00:01:44.436 --> 00:01:46.665 line:96%,end
+37
+00:01:30.686 --> 00:01:32.915 line:96%,end
 star and distorts the star's measured
 
-45
-00:01:46.665 --> 00:01:47.193 line:96%,end
+38
+00:01:32.915 --> 00:01:33.443 line:96%,end
 velocity.
 
-46
-00:01:48.800 --> 00:01:51.071 line:96%,end
+39
+00:01:35.050 --> 00:01:37.283 line:96%,end
 Misaligned orbits are common among hot
 
-47
-00:01:51.071 --> 00:01:53.284 line:96%,end
+40
+00:01:37.283 --> 00:01:39.459 line:96%,end
 Jupiters, giant planets on close-in
 
-48
-00:01:53.284 --> 00:01:55.672 line:96%,end
-orbits, thought to result from violent
+41
+00:01:39.459 --> 00:01:41.978 line:96%,end
+orbits, but tides may since have reshaped
 
-49
-00:01:55.672 --> 00:01:58.234 line:96%,end
-dynamics after the disk dispersed, driven
+42
+00:01:41.978 --> 00:01:43.008 line:96%,end
+their obliquities.
 
-50
-00:01:58.234 --> 00:02:00.447 line:96%,end
-by interactions among planets or with
+43
+00:01:43.352 --> 00:01:45.470 line:96%,end
+Warm Jupiters on wider orbits around
 
-51
-00:02:00.447 --> 00:02:02.660 line:96%,end
-companion stars, and rarer for warm
+44
+00:01:45.470 --> 00:01:48.161 line:96%,end
+single stars, where tides are weaker, tend
 
-52
-00:02:02.660 --> 00:02:04.931 line:96%,end
-Jupiters on wider orbits around single
+45
+00:01:48.161 --> 00:01:48.963 line:96%,end
+to be aligned.
 
-53
-00:02:04.931 --> 00:02:05.281 line:96%,end
-stars.
-
-54
-00:02:05.630 --> 00:02:08.134 line:96%,end
+46
+00:01:49.307 --> 00:01:51.769 line:96%,end
 But transits become rare beyond a few tens
 
-55
-00:02:08.134 --> 00:02:10.813 line:96%,end
+47
+00:01:51.769 --> 00:01:54.402 line:96%,end
 of days, and at a few astronomical units,
 
-56
-00:02:10.813 --> 00:02:13.142 line:96%,end
+48
+00:01:54.402 --> 00:01:56.693 line:96%,end
 where tides are too weak to realign the
 
+49
+00:01:56.693 --> 00:01:58.696 line:96%,end
+star, measurements remain sparse.
+
+50
+00:02:02.260 --> 00:02:04.847 line:96%,end
+Beyond close-in planets, obliquities have
+
+51
+00:02:04.847 --> 00:02:07.551 line:96%,end
+been measured in very different systems:
+
+52
+00:02:07.551 --> 00:02:09.785 line:96%,end
+cold Jupiters and brown dwarfs around
+
+53
+00:02:09.785 --> 00:02:12.372 line:96%,end
+Sun-like stars, imaged companions at tens
+
+54
+00:02:12.372 --> 00:02:14.548 line:96%,end
+of astronomical units, and stellar
+
+55
+00:02:14.548 --> 00:02:17.193 line:96%,end
+binaries, mostly around hotter stars or on
+
+56
+00:02:17.193 --> 00:02:18.487 line:96%,end
+very different orbits.
+
 57
-00:02:13.142 --> 00:02:15.181 line:96%,end
-star, the record is almost empty.
+00:02:18.839 --> 00:02:21.073 line:96%,end
+These samples differ in host star and
 
 58
-00:02:18.820 --> 00:02:21.222 line:96%,end
-Gaia's fourth data release changes this.
+00:02:21.073 --> 00:02:21.720 line:96%,end
+separation.
 
 59
-00:02:21.582 --> 00:02:23.503 line:96%,end
-Its astrometric orbits give the
+00:02:22.073 --> 00:02:24.425 line:96%,end
+So how does spin-orbit alignment change
 
 60
-00:02:23.503 --> 00:02:25.725 line:96%,end
-inclination of eighteen hundred dark
+00:02:24.425 --> 00:02:26.953 line:96%,end
+from planets to stars, on similar orbits
 
 61
-00:02:25.725 --> 00:02:28.247 line:96%,end
-companions, too faint to be seen in the
+00:02:26.953 --> 00:02:28.187 line:96%,end
+around similar stars?
 
 62
-00:02:28.247 --> 00:02:30.948 line:96%,end
-star's light, at one to three astronomical
+00:02:30.130 --> 00:02:32.617 line:96%,end
+Gaia's fourth data release offers such a
 
 63
-00:02:30.948 --> 00:02:32.870 line:96%,end
-units, mostly around K dwarfs.
+00:02:32.617 --> 00:02:33.042 line:96%,end
+sample.
 
 64
-00:02:34.055 --> 00:02:36.459 line:96%,end
-We split them by mass ratio, where the
+00:02:33.406 --> 00:02:35.347 line:96%,end
+Its astrometric orbits give the
 
 65
-00:02:36.459 --> 00:02:38.569 line:96%,end
-host metallicity changes within the
+00:02:35.347 --> 00:02:37.592 line:96%,end
+inclination of eighteen hundred dark
 
 66
-00:02:38.569 --> 00:02:40.973 line:96%,end
-brown-dwarf desert, and at the largest
+00:02:37.592 --> 00:02:40.140 line:96%,end
+companions, too faint to be seen in the
 
 67
-00:02:40.973 --> 00:02:43.318 line:96%,end
-mass a stable disk can hold relative to
+00:02:40.140 --> 00:02:42.506 line:96%,end
+star's light, mostly at one to three
 
 68
-00:02:43.318 --> 00:02:45.663 line:96%,end
-its star, into giant planets, brown
+00:02:42.506 --> 00:02:45.053 line:96%,end
+astronomical units and around K dwarfs,
 
 69
-00:02:45.663 --> 00:02:47.363 line:96%,end
-dwarfs, and low-mass stars.
+00:02:45.053 --> 00:02:47.116 line:96%,end
+with masses from planets to stars.
 
 70
-00:02:48.885 --> 00:02:51.172 line:96%,end
-Companions at a few astronomical units
+00:02:48.330 --> 00:02:50.734 line:96%,end
+We split them by mass ratio, where the
 
 71
-00:02:51.172 --> 00:02:53.810 line:96%,end
-rarely transit, so the Rossiter-McLaughlin
+00:02:50.734 --> 00:02:52.844 line:96%,end
+host metallicity changes within the
 
 72
-00:02:53.810 --> 00:02:55.158 line:96%,end
-effect is out of reach.
+00:02:52.844 --> 00:02:55.248 line:96%,end
+brown-dwarf desert, and at the largest
 
 73
-00:02:55.510 --> 00:02:56.917 line:96%,end
-But TESS sees starspots.
+00:02:55.248 --> 00:02:57.593 line:96%,end
+mass a stable disk can hold relative to
 
 74
-00:02:57.269 --> 00:02:59.497 line:96%,end
-A star viewed equator-on shows strong
+00:02:57.593 --> 00:02:59.938 line:96%,end
+its star, into giant planets, brown
 
 75
-00:02:59.497 --> 00:03:01.960 line:96%,end
-brightness modulation as its spots rotate
+00:02:59.938 --> 00:03:01.638 line:96%,end
+dwarfs, and low-mass stars.
 
 76
-00:03:01.960 --> 00:03:03.074 line:96%,end
-in and out of view.
+00:03:03.160 --> 00:03:05.447 line:96%,end
+Companions at a few astronomical units
 
 77
-00:03:03.425 --> 00:03:05.712 line:96%,end
-Viewed pole-on, the same star barely
+00:03:05.447 --> 00:03:08.085 line:96%,end
+rarely transit, so the Rossiter-McLaughlin
 
 78
-00:03:05.712 --> 00:03:06.122 line:96%,end
-varies.
+00:03:08.085 --> 00:03:09.433 line:96%,end
+effect is out of reach.
 
 79
-00:03:06.474 --> 00:03:09.054 line:96%,end
-So if spins and orbits are aligned, hosts
+00:03:09.785 --> 00:03:11.192 line:96%,end
+But TESS sees starspots.
 
 80
-00:03:09.054 --> 00:03:11.223 line:96%,end
-with edge-on orbits should vary more.
+00:03:11.544 --> 00:03:13.772 line:96%,end
+A star viewed equator-on shows strong
 
 81
-00:03:12.810 --> 00:03:15.436 line:96%,end
-The TESS All-Sky Rotation Survey, TARS,
+00:03:13.772 --> 00:03:16.235 line:96%,end
+brightness modulation as its spots rotate
 
 82
-00:03:15.436 --> 00:03:17.883 line:96%,end
-measured rotation periods and modulation
+00:03:16.235 --> 00:03:17.349 line:96%,end
+in and out of view.
 
 83
-00:03:17.883 --> 00:03:20.270 line:96%,end
-amplitudes for three hundred and one of
+00:03:17.700 --> 00:03:19.987 line:96%,end
+Viewed pole-on, the same star barely
 
 84
-00:03:20.270 --> 00:03:20.986 line:96%,end
-these hosts.
+00:03:19.987 --> 00:03:20.397 line:96%,end
+varies.
 
 85
-00:03:21.344 --> 00:03:23.731 line:96%,end
-To compare fairly, we place each host
+00:03:20.749 --> 00:03:23.329 line:96%,end
+So if spins and orbits are aligned, hosts
 
 86
-00:03:23.731 --> 00:03:26.059 line:96%,end
-among TESS field stars, and pick the
+00:03:23.329 --> 00:03:25.498 line:96%,end
+with edge-on orbits should vary more.
 
 87
-00:03:26.059 --> 00:03:28.565 line:96%,end
-sixty-four most similar in temperature,
+00:03:27.085 --> 00:03:29.711 line:96%,end
+The TESS All-Sky Rotation Survey, TARS,
 
 88
-00:03:28.565 --> 00:03:30.594 line:96%,end
-rotation period, and brightness.
+00:03:29.711 --> 00:03:32.158 line:96%,end
+measured rotation periods and modulation
 
 89
-00:03:30.952 --> 00:03:33.519 line:96%,end
-The host's amplitude minus their median is
+00:03:32.158 --> 00:03:34.545 line:96%,end
+amplitudes for three hundred and one of
 
 90
-00:03:33.519 --> 00:03:34.772 line:96%,end
-its amplitude excess.
+00:03:34.545 --> 00:03:35.261 line:96%,end
+these hosts.
 
 91
-00:03:36.315 --> 00:03:38.476 line:96%,end
-For the giant planets and brown dwarfs
+00:03:35.619 --> 00:03:38.006 line:96%,end
+To compare fairly, we place each host
 
 92
-00:03:38.476 --> 00:03:40.471 line:96%,end
-together, plotted against orbital
+00:03:38.006 --> 00:03:40.334 line:96%,end
+among TESS field stars, and pick the
 
 93
-00:03:40.471 --> 00:03:42.631 line:96%,end
-inclination, the excess rises toward
+00:03:40.334 --> 00:03:42.840 line:96%,end
+sixty-four most similar in temperature,
 
 94
-00:03:42.631 --> 00:03:43.463 line:96%,end
-edge-on orbits.
+00:03:42.840 --> 00:03:44.869 line:96%,end
+rotation period, and brightness.
 
 95
-00:03:44.560 --> 00:03:45.768 line:96%,end
-Could chance do this?
+00:03:45.227 --> 00:03:47.794 line:96%,end
+The host's amplitude minus their median is
 
 96
-00:03:46.113 --> 00:03:48.414 line:96%,end
-We shuffle the inclinations among hosts
+00:03:47.794 --> 00:03:49.047 line:96%,end
+its amplitude excess.
 
 97
-00:03:48.414 --> 00:03:51.003 line:96%,end
-with similarly precise orbits, and fit the
+00:03:50.590 --> 00:03:52.751 line:96%,end
+For the giant planets and brown dwarfs
 
 98
-00:03:51.003 --> 00:03:51.693 line:96%,end
-slope again.
+00:03:52.751 --> 00:03:54.746 line:96%,end
+together, plotted against orbital
 
 99
-00:03:52.038 --> 00:03:54.282 line:96%,end
-Shuffling breaks any real link between
+00:03:54.746 --> 00:03:56.906 line:96%,end
+inclination, the excess rises toward
 
 100
-00:03:54.282 --> 00:03:56.871 line:96%,end
-inclination and amplitude, so the shuffled
+00:03:56.906 --> 00:03:57.738 line:96%,end
+edge-on orbits.
 
 101
-00:03:56.871 --> 00:03:59.287 line:96%,end
-slopes show what chance alone can produce.
+00:03:58.835 --> 00:04:00.022 line:96%,end
+Could chance do this?
 
 102
-00:03:59.632 --> 00:04:02.048 line:96%,end
-A slope as steep as the real one turns up
+00:04:00.361 --> 00:04:02.621 line:96%,end
+We shuffle the inclinations among hosts
 
 103
-00:04:02.048 --> 00:04:04.579 line:96%,end
-only four times in a million shuffles:
+00:04:02.621 --> 00:04:05.163 line:96%,end
+with similarly precise orbits, and fit the
 
 104
-00:04:04.579 --> 00:04:05.845 line:96%,end
-four point four sigma.
+00:04:05.163 --> 00:04:05.841 line:96%,end
+slope again.
 
 105
-00:04:07.365 --> 00:04:09.878 line:96%,end
-So for giant planets and brown dwarfs,
+00:04:06.180 --> 00:04:08.384 line:96%,end
+Shuffling breaks any real link between
 
 106
-00:04:09.878 --> 00:04:12.636 line:96%,end
-hosts with edge-on orbits do vary more, as
+00:04:08.384 --> 00:04:10.926 line:96%,end
+inclination and amplitude, so the shuffled
 
 107
-00:04:12.636 --> 00:04:13.984 line:96%,end
-aligned spins predict.
+00:04:10.926 --> 00:04:13.299 line:96%,end
+slopes show what chance alone can produce.
 
 108
-00:04:14.352 --> 00:04:16.803 line:96%,end
-Simulated populations turn this into an
+00:04:13.638 --> 00:04:16.011 line:96%,end
+A slope as steep as the real one turns up
 
 109
-00:04:16.803 --> 00:04:19.132 line:96%,end
-obliquity dispersion of about fifteen
+00:04:16.011 --> 00:04:18.497 line:96%,end
+only four times in a million shuffles:
 
 110
-00:04:19.132 --> 00:04:21.829 line:96%,end
-degrees, a typical spin-orbit angle under
+00:04:18.497 --> 00:04:19.740 line:96%,end
+four point four sigma.
 
 111
-00:04:21.829 --> 00:04:24.342 line:96%,end
-twenty degrees, and below twenty-seven
+00:04:20.079 --> 00:04:22.452 line:96%,end
+Field stars given the hosts' inclinations
 
 112
-00:04:24.342 --> 00:04:26.242 line:96%,end
-degrees at ninety-five percent
+00:04:22.452 --> 00:04:23.526 line:96%,end
+show no such trend.
 
 113
-00:04:26.242 --> 00:04:26.977 line:96%,end
-credibility.
+00:04:25.085 --> 00:04:27.804 line:96%,end
+Separately, giant planets and brown dwarfs
 
 114
-00:04:28.250 --> 00:04:30.641 line:96%,end
-Stellar companions show no such trend,
+00:04:27.804 --> 00:04:30.523 line:96%,end
+each show the rise, at three point one and
 
 115
-00:04:30.641 --> 00:04:32.683 line:96%,end
-favoring a broader distribution of
+00:04:30.523 --> 00:04:31.853 line:96%,end
+two point eight sigma.
 
 116
-00:04:32.683 --> 00:04:35.249 line:96%,end
-obliquities, with a dispersion near sixty
+00:04:32.215 --> 00:04:34.632 line:96%,end
+Simulated populations turn this into an
 
 117
-00:04:35.249 --> 00:04:37.640 line:96%,end
-degrees that is only loosely constrained.
+00:04:34.632 --> 00:04:36.928 line:96%,end
+obliquity dispersion of about fifteen
 
 118
-00:04:39.800 --> 00:04:42.320 line:96%,end
-Splitting the hosts by mass ratio answers
+00:04:36.928 --> 00:04:39.587 line:96%,end
+degrees, a typical spin-orbit angle under
 
 119
-00:04:42.320 --> 00:04:44.060 line:96%,end
-the question we started with.
+00:04:39.587 --> 00:04:42.064 line:96%,end
+twenty degrees, and below twenty-seven
 
 120
-00:04:44.420 --> 00:04:47.000 line:96%,end
-For giant planets and most brown dwarfs,
+00:04:42.064 --> 00:04:43.937 line:96%,end
+degrees at ninety-five percent
 
 121
-00:04:47.000 --> 00:04:49.460 line:96%,end
-the slope stays high, as aligned spins
+00:04:43.937 --> 00:04:44.662 line:96%,end
+credibility.
 
 122
-00:04:49.460 --> 00:04:49.940 line:96%,end
-predict.
+00:04:45.955 --> 00:04:48.465 line:96%,end
+The eighty-nine stellar companions show no
 
 123
-00:04:50.300 --> 00:04:53.000 line:96%,end
-It falls toward zero, the value for random
+00:04:48.465 --> 00:04:50.390 line:96%,end
+such trend, favoring a broader
 
 124
-00:04:53.000 --> 00:04:55.700 line:96%,end
-spins, as the companion approaches a tenth
+00:04:50.390 --> 00:04:52.608 line:96%,end
+distribution of obliquities, with a
 
 125
-00:04:55.700 --> 00:04:57.500 line:96%,end
-of the host's mass and beyond.
+00:04:52.608 --> 00:04:55.118 line:96%,end
+dispersion near sixty degrees that is only
 
 126
-00:04:59.505 --> 00:05:01.971 line:96%,end
-Our dispersion of about fifteen degrees
+00:04:55.118 --> 00:04:56.285 line:96%,end
+loosely constrained.
 
 127
-00:05:01.971 --> 00:05:04.621 line:96%,end
-agrees with cold Jupiters and brown dwarfs
+00:04:58.450 --> 00:05:00.835 line:96%,end
+Splitting the hosts by mass ratio, the
 
 128
-00:05:04.621 --> 00:05:07.210 line:96%,end
-measured one by one, whose misalignment
+00:05:00.835 --> 00:05:03.104 line:96%,end
+slope stays high for giant planets and
 
 129
-00:05:07.210 --> 00:05:09.676 line:96%,end
-grows with eccentricity, and directly
+00:05:03.104 --> 00:05:05.373 line:96%,end
+brown dwarfs, and weakens toward the
 
 130
-00:05:09.676 --> 00:05:11.649 line:96%,end
-imaged companions within twenty
+00:05:05.373 --> 00:05:06.478 line:96%,end
+stellar companions.
 
 131
-00:05:11.649 --> 00:05:14.176 line:96%,end
-astronomical units are mostly consistent
+00:05:06.827 --> 00:05:09.212 line:96%,end
+A difference this large arises by chance
 
 132
-00:05:14.176 --> 00:05:15.101 line:96%,end
-with alignment.
+00:05:09.212 --> 00:05:11.772 line:96%,end
+about once in a hundred tries, and Gaia's
 
 133
-00:05:15.471 --> 00:05:18.183 line:96%,end
-Pairs of giant planets, and cold Jupiters
+00:05:11.772 --> 00:05:14.041 line:96%,end
+own photometry hints at the same trend.
 
 134
-00:05:18.183 --> 00:05:20.525 line:96%,end
-with inner transiting planets, show
+00:05:16.030 --> 00:05:18.496 line:96%,end
+Our dispersion of about fifteen degrees
 
 135
-00:05:20.525 --> 00:05:22.991 line:96%,end
-mutual-inclination dispersions of about
+00:05:18.496 --> 00:05:21.146 line:96%,end
+agrees with cold Jupiters and brown dwarfs
 
 136
-00:05:22.991 --> 00:05:24.409 line:96%,end
-ten to fifteen degrees.
+00:05:21.146 --> 00:05:23.735 line:96%,end
+measured one by one, whose misalignment
 
 137
-00:05:24.779 --> 00:05:27.306 line:96%,end
-Together, planetary orbits and stellar
+00:05:23.735 --> 00:05:26.201 line:96%,end
+grows with eccentricity, and directly
 
 138
-00:05:27.306 --> 00:05:29.895 line:96%,end
-spins look coherent at a few astronomical
+00:05:26.201 --> 00:05:28.174 line:96%,end
+imaged companions within twenty
 
 139
-00:05:29.895 --> 00:05:30.265 line:96%,end
-units.
+00:05:28.174 --> 00:05:30.701 line:96%,end
+astronomical units are mostly consistent
 
 140
-00:05:32.185 --> 00:05:34.393 line:96%,end
-Stellar companions have been studied
+00:05:30.701 --> 00:05:31.626 line:96%,end
+with alignment.
 
 141
-00:05:34.393 --> 00:05:36.779 line:96%,end
-before, but in very different systems.
+00:05:31.996 --> 00:05:34.708 line:96%,end
+Pairs of giant planets, and cold Jupiters
 
 142
-00:05:37.137 --> 00:05:39.345 line:96%,end
-Close eclipsing binaries of low-mass
+00:05:34.708 --> 00:05:37.050 line:96%,end
+with inner transiting planets, show
 
 143
-00:05:39.345 --> 00:05:41.791 line:96%,end
-stars, on orbits of a few days, have
+00:05:37.050 --> 00:05:39.516 line:96%,end
+mutual-inclination dispersions of about
 
 144
-00:05:41.791 --> 00:05:43.939 line:96%,end
-obliquities of eight to twenty-nine
+00:05:39.516 --> 00:05:40.934 line:96%,end
+ten to fifteen degrees.
 
 145
-00:05:43.939 --> 00:05:44.416 line:96%,end
-degrees.
+00:05:41.304 --> 00:05:43.831 line:96%,end
+Together, planetary orbits and stellar
 
 146
-00:05:44.774 --> 00:05:47.280 line:96%,end
-Astrometric binaries with late B to early
+00:05:43.831 --> 00:05:46.420 line:96%,end
+spins look coherent at a few astronomical
 
 147
-00:05:47.280 --> 00:05:49.846 line:96%,end
-F primaries at about one astronomical unit
+00:05:46.420 --> 00:05:46.790 line:96%,end
+units.
 
 148
-00:05:49.846 --> 00:05:52.471 line:96%,end
-are mostly aligned, and solar-type visual
+00:05:48.710 --> 00:05:51.500 line:96%,end
+So on similar orbits around similar stars,
 
 149
-00:05:52.471 --> 00:05:55.036 line:96%,end
-binaries, with companions above half the
+00:05:51.500 --> 00:05:54.105 line:96%,end
+giant planets and brown dwarfs are mostly
 
 150
-00:05:55.036 --> 00:05:57.423 line:96%,end
-primary's mass, appear aligned within
+00:05:54.105 --> 00:05:56.771 line:96%,end
+aligned, consistent with their formation
 
 151
-00:05:57.423 --> 00:05:59.332 line:96%,end
-about thirty astronomical units.
+00:05:56.771 --> 00:05:57.329 line:96%,end
+in disks.
 
 152
-00:05:59.690 --> 00:06:02.196 line:96%,end
-Our stellar companions sit in a corner no
+00:05:57.701 --> 00:06:00.182 line:96%,end
+Toward stellar companions, beyond the
 
 153
-00:06:02.196 --> 00:06:05.179 line:96%,end
-one had reached: K dwarfs, at one to three
+00:06:00.182 --> 00:06:02.848 line:96%,end
+largest mass a disk can stably hold, the
 
 154
-00:06:05.179 --> 00:06:07.864 line:96%,end
-astronomical units, with companions only a
+00:06:02.848 --> 00:06:05.452 line:96%,end
+alignment weakens, suggesting a growing
 
 155
-00:06:07.864 --> 00:06:10.012 line:96%,end
-tenth to a fifth of the host's mass.
+00:06:05.452 --> 00:06:08.181 line:96%,end
+share that formed like binary stars, with
 
 156
-00:06:10.370 --> 00:06:12.697 line:96%,end
-Here, the obliquities appear broader.
+00:06:08.181 --> 00:06:10.475 line:96%,end
+the two channels overlapping in mass.
 
 157
-00:06:14.680 --> 00:06:15.931 line:96%,end
-A simple picture fits.
+00:06:10.847 --> 00:06:13.204 line:96%,end
+Such pairs start with unrelated spins.
 
 158
-00:06:16.272 --> 00:06:18.717 line:96%,end
-Giant planets and brown dwarfs most likely
+00:06:13.576 --> 00:06:16.180 line:96%,end
+Accretion can realign them, but it also
 
 159
-00:06:18.717 --> 00:06:20.935 line:96%,end
-formed in the disk around the star and
+00:06:16.180 --> 00:06:18.536 line:96%,end
+drives them toward equal masses, so
 
 160
-00:06:20.935 --> 00:06:22.015 line:96%,end
-inherited its spin.
+00:06:18.536 --> 00:06:20.893 line:96%,end
+companions left near a tenth of their
 
 161
-00:06:22.356 --> 00:06:24.915 line:96%,end
-Toward higher mass ratios, more companions
+00:06:20.893 --> 00:06:23.373 line:96%,end
+host's mass may keep their misalignment.
 
 162
-00:06:24.915 --> 00:06:27.474 line:96%,end
-form like binary stars, from a fragmenting
+00:06:23.745 --> 00:06:26.411 line:96%,end
+Gaia's final data release will extend this
 
 163
-00:06:27.474 --> 00:06:29.805 line:96%,end
-cloud core, with spins and orbits that
+00:06:26.411 --> 00:06:29.264 line:96%,end
+comparison across mass ratio, separation,
 
 164
-00:06:29.805 --> 00:06:30.942 line:96%,end
-start out unrelated.
-
-165
-00:06:31.283 --> 00:06:33.728 line:96%,end
-Accretion can realign such pairs, but it
-
-166
-00:06:33.728 --> 00:06:36.173 line:96%,end
-also drives them toward equal masses, so
-
-167
-00:06:36.173 --> 00:06:38.618 line:96%,end
-companions that remain at a tenth of their
-
-168
-00:06:38.618 --> 00:06:40.779 line:96%,end
-host mass may keep their misalignment.
+00:06:29.264 --> 00:06:30.318 line:96%,end
+and eccentricity.
 
