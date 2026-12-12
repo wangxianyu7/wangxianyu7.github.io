@@ -1,83 +1,228 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Videos &amp; Animations</title>
-<style>
-:root{--bg:#14161a;--panel:#1d2026;--fg:#e8e6e1;--dim:#9a968e;--acc:#e8a33d;--bd:#333;--btn:#2b2f38}
-[data-theme=light]{--bg:#f0eee8;--panel:#fff;--fg:#2b2a27;--dim:#6f6b62;--acc:#c07d10;--bd:#d5d2ca;--btn:#eceae3}
-*{box-sizing:border-box}
-body{margin:0;font:15px/1.6 -apple-system,'Helvetica Neue',sans-serif;background:var(--bg);color:var(--fg);padding:18px}
-main{max-width:960px;margin:0 auto}
-h1{font-size:20px;margin:0 0 4px;display:flex;align-items:center;gap:12px}
-.sub{font-size:13px;color:var(--dim);margin:0 0 16px}
-#langbtn,#themebtn{background:var(--btn);color:var(--fg);border:1px solid var(--bd);border-radius:6px;padding:4px 12px;cursor:pointer;font-size:13px}
-#themebtn{margin-left:auto}
-.panel{background:var(--panel);border-radius:10px;padding:14px 16px;margin-bottom:14px}
-video{width:100%;height:auto;border-radius:8px;display:block;background:#000}
-video::cue{font-size:0.7em;line-height:1.25;background:rgba(0,0,0,0.6)}
-a{color:var(--acc)}
-.links{font-size:14px;color:var(--dim)}
-.subs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;font-size:13px;color:var(--dim)}
-.subs button{background:var(--btn);color:var(--fg);border:1px solid var(--bd);border-radius:6px;padding:3px 12px;cursor:pointer;font-size:13px}
-.subs button.on{background:var(--acc);border-color:var(--acc);color:#111}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xian-Yu</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+      /* Same look as asset/research.html */
+      body {
+        background-color: #222;
+        color: white;
+        font-family: 'normal';
+      }
+      .banner {
+        background-image: url('../img/pexels-frank-cone-3214110.jpg');
+        background-size: cover;
+        background-position: center;
+        height: 300px;
+      }
+      a, a:visited {
+        color: white;
+      }
+      .navbar-toggler {
+        background-color: rgba(255, 255, 255, 0.7);
+      }
+      .navbar-nav .nav-link {
+        color: #ffffff;
+      }
+      .dropdown-menu {
+        background-color: rgba(255, 255, 255, 0.7);
+      }
+      .dropdown-item {
+        color: #000000;
+        font-size: 0.85rem;
+      }
+      .dark-section {
+        background-color: rgba(30, 30, 30, 0.9);
+        padding: 50px 10%;
+        margin-top: -20px;
+      }
+      .dark-section > h2, .dark-section > p, .dark-section > video, .dark-section > .subs {
+        max-width: 1100px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .dark-section h2 {
+        font-size: 2rem;
+        font-weight: bold;
+      }
+      .dark-section p {
+        font-size: 1.2rem;
+        line-height: 1.5;
+      }
+      video {
+        width: 100%;
+        max-width: 1100px;
+        height: auto;
+        display: block;
+        background: #000;
+        border-radius: 6px;
+      }
+      video::cue {
+        font-size: 0.7em;
+        line-height: 1.25;
+        background: rgba(0, 0, 0, 0.6);
+      }
+      .subs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        margin-top: 12px;
+        font-size: 1rem;
+        color: rgba(255, 255, 255, 0.75);
+      }
+      .subs button {
+        background: transparent;
+        color: white;
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        border-radius: 4px;
+        padding: 2px 12px;
+        cursor: pointer;
+        font-size: 0.95rem;
+      }
+      .subs button.on {
+        background: white;
+        color: #222;
+      }
+      .separator {
+        width: 80%;
+        height: 2px;
+        background-color: rgba(255, 255, 255, 0.3);
+        margin: 40px auto;
+      }
+      @media (max-width: 768px) {
+        .dark-section {
+          padding: 50px 5%;
+        }
+      }
+      .footer {
+        text-align: center;
+        padding: 20px;
+        background-color: #111;
+        color: white;
+        margin-top: 30px;
+      }
+    </style>
 </head>
 <body>
-<main>
-<h1><span data-i18n="title">Videos &amp; Animations</span>
-<button id="themebtn" onclick="toggleTheme()">&#9788;</button>
-<button id="langbtn" onclick="toggleLang()">中文</button></h1>
-<p class="sub" data-i18n="sub">Animated explainers of our papers.</p>
+  <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+    <a class="navbar-brand ms-5" href="../index.html" style="color: white;">Xian-Yu Wang</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span data-i18n="menu">MENU</span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-item nav-link" href="../asset/research.html" data-i18n="navResearch">Research</a>
+        <a class="nav-item nav-link" href="../asset/mentoring.html" data-i18n="navMentoring">Mentoring</a>
+        <div class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="dataCodeDrop" data-bs-toggle="dropdown" aria-expanded="false" data-i18n="navDataCode">Data &amp; Code</a>
+          <div class="dropdown-menu" aria-labelledby="dataCodeDrop">
+            <a class="dropdown-item" href="../tools/transit_predictor.html" data-i18n="navTransitPredictor">Transit Predictor</a>
+            <a class="dropdown-item" href="../tools/ld_u1u2.html" data-i18n="navLimbDark">Limb-Darkening (u1, u2)</a>
+            <a class="dropdown-item" href="https://www.stellarobliquity.com" target="_blank" rel="noopener" data-i18n="navObliquityCatalog">Stellar Obliquity Catalog</a>
+            <a class="dropdown-item" href="https://tess-lightcurve-quicklook.streamlit.app/" target="_blank" rel="noopener" data-i18n="navTessLcViewer">TESS LC Viewer</a>
+            <div class="dropdown-divider"></div>
+            <h6 class="dropdown-header" data-i18n="navVideos">Videos &amp; Animations</h6>
+            <a class="dropdown-item" href="./" data-i18n="navVideoExplainer">Explainer Video</a>
+          </div>
+        </div>
+        <a class="nav-item nav-link" href="#" id="langToggle" style="cursor:pointer;">中文</a>
+      </div>
+    </div>
+  </nav>
 
-<h2 style="font-size:16px;margin:18px 0 8px" data-i18n="v1title">Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample</h2>
-<p class="sub" data-i18n="v1sub">An overview of the paper (about 8 min, narrated).</p>
+  <div class="banner"></div>
 
-<div class="panel">
-  <video controls preload="metadata" poster="gaia_dr4_obliquity_explainer_poster.jpg">
-    <source src="gaia_dr4_obliquity_explainer.mp4" type="video/mp4">
-    <track kind="subtitles" src="gaia_dr4_obliquity_explainer.en.vtt" srclang="en" label="English">
-    <track kind="subtitles" src="gaia_dr4_obliquity_explainer.zh.vtt" srclang="zh" label="中文">
-    <track kind="subtitles" src="gaia_dr4_obliquity_explainer.bi.vtt" srclang="zh" label="English + 中文">
-  </video>
-  <div class="subs"><span data-i18n="subslabel">Subtitles:</span>
-    <button data-track="-1" class="on" data-i18n="off">Off</button>
-    <button data-track="0">English</button>
-    <button data-track="1">中文</button>
-    <button data-track="2">English + 中文</button>
-    <span data-i18n="subshint">(also in the player's CC menu)</span></div>
-</div>
+  <div class="dark-section" id="gaia-dr4-obliquity">
+    <h2>Stellar Obliquities from Giant Planets to Stellar Companions in the Gaia DR4 Gold Sample</h2>
+    <p data-i18n="v1sub">An overview of the paper (about 7 minutes, narrated).</p>
+    <video controls preload="metadata" poster="gaia_dr4_obliquity_explainer_poster.jpg">
+      <source src="gaia_dr4_obliquity_explainer.mp4" type="video/mp4">
+      <track kind="subtitles" src="gaia_dr4_obliquity_explainer.en.vtt" srclang="en" label="English">
+      <track kind="subtitles" src="gaia_dr4_obliquity_explainer.zh.vtt" srclang="zh" label="中文">
+      <track kind="subtitles" src="gaia_dr4_obliquity_explainer.bi.vtt" srclang="zh" label="English + 中文">
+    </video>
+    <div class="subs"><span data-i18n="subslabel">Subtitles:</span>
+      <button data-track="-1" class="on" data-i18n="off">Off</button>
+      <button data-track="0">English</button>
+      <button data-track="1">中文</button>
+      <button data-track="2">English + 中文</button>
+    </div>
+    <div class="separator"></div>
+    <p data-i18n="links">Paper: Wang (2026), submitted to ApJ Letters (arXiv link coming soon). Code and data: <a href="https://github.com/wangxianyu7/GaiaDR4GoldSampleStellarObliquity" target="_blank" rel="noopener">GitHub</a>.</p>
+  </div>
 
-<div class="panel links">
-  <span data-i18n="links">Paper: Wang (2026), submitted to ApJ Letters (arXiv link coming soon). Code and data: <a href="https://github.com/wangxianyu7/GaiaDR4GoldSampleStellarObliquity">GitHub</a>.</span>
-</div>
+  <footer class="footer">
+    <p data-i18n="footer">&copy; 2026 Xian-Yu Wang - Department of Astronomy, Indiana University Bloomington</p>
+  </footer>
 
-<p class="links"><a href="../index.html" data-i18n="home">&larr; Home</a></p>
-</main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    (function () {
+      // English is read from the page; only the Chinese versions are kept here (as in asset/research.html).
+      var zh = {
+        menu: "菜单",
+        navResearch: "研究",
+        navMentoring: "指导",
+        navDataCode: "数据与代码",
+        navTransitPredictor: "凌星预报",
+        navLimbDark: "临边昏暗 (u1, u2)",
+        navObliquityCatalog: "恒星倾角目录",
+        navTessLcViewer: "TESS 光变查看器",
+        navVideos: "视频与动画",
+        navVideoExplainer: "讲解视频",
+        v1sub: "论文概览（约 7 分钟，带旁白）。",
+        subslabel: "字幕：",
+        off: "关闭",
+        links: "论文：Wang (2026)，已投稿 ApJ Letters（arXiv 链接即将提供）。代码与数据：<a href=\"https://github.com/wangxianyu7/GaiaDR4GoldSampleStellarObliquity\" target=\"_blank\" rel=\"noopener\">GitHub</a>。",
+        footer: "&copy; 2026 汪宪钰 - 印第安纳大学布卢明顿分校 天文系"
+      };
+      var nodes = document.querySelectorAll("[data-i18n]");
+      var en = {};
+      nodes.forEach(function (el) { en[el.dataset.i18n] = el.innerHTML; });
+      var btn = document.getElementById("langToggle");
+      function setLang(lang) {
+        nodes.forEach(function (el) {
+          var key = el.dataset.i18n;
+          el.innerHTML = (lang === "zh" && zh[key] != null) ? zh[key] : en[key];
+        });
+        document.documentElement.lang = (lang === "zh") ? "zh" : "en";
+        if (btn) btn.textContent = (lang === "zh") ? "EN" : "中文";
+        try { localStorage.setItem("lang", lang); } catch (e) {}
+      }
+      var saved = null;
+      try { saved = localStorage.getItem("lang"); } catch (e) {}
+      if (saved !== "en" && saved !== "zh") {
+        var navLang = (navigator.language || navigator.userLanguage || "").toLowerCase();
+        saved = navLang.indexOf("zh") === 0 ? "zh" : "en";
+      }
+      setLang(saved);
+      if (btn) {
+        btn.addEventListener("click", function (e) {
+          e.preventDefault();
+          setLang(document.documentElement.lang === "zh" ? "en" : "zh");
+        });
+      }
 
-<script>
-function toggleTheme(){const h=document.documentElement;h.dataset.theme=h.dataset.theme==='light'?'':'light';try{localStorage.videotheme=h.dataset.theme;}catch(e){}}
-try{if(localStorage.videotheme)document.documentElement.dataset.theme=localStorage.videotheme;}catch(e){}
-const I18N={zh:{title:"视频与动画",sub:"我们论文的动画讲解。",v1title:"Gaia DR4 金样本中从巨行星到恒星伴星的恒星倾角",v1sub:"论文概览（约 8 分钟，带旁白）。",subslabel:"字幕：",off:"关闭",subshint:"（也可在播放器的 CC 菜单中选择）",links:"论文：Wang (2026)，已投稿 ApJ Letters（arXiv 链接即将提供）。代码与数据：<a href=\"https://github.com/wangxianyu7/GaiaDR4GoldSampleStellarObliquity\">GitHub</a>。",home:"← 返回主页"}};
-let L='en';
-function applyLang(){
-  document.getElementById('langbtn').textContent=L==='en'?'中文':'EN';
-  document.documentElement.lang=L==='zh'?'zh':'en';
-  document.querySelectorAll('[data-i18n]').forEach(e=>{
-    const k=e.getAttribute('data-i18n');
-    if(!e.hasAttribute('data-en'))e.setAttribute('data-en',e.innerHTML);
-    e.innerHTML=(L==='zh'&&I18N.zh[k])?I18N.zh[k]:e.getAttribute('data-en');});
-}
-function toggleLang(){L=L==='en'?'zh':'en';try{localStorage.videolang=L;}catch(e){}applyLang();}
-try{if(localStorage.videolang==='zh')L='zh';}catch(e){}
-applyLang();
-const vid=document.querySelector('video');
-function setSubs(k){[...vid.textTracks].forEach((t,i)=>{t.mode=i===k?'showing':'disabled';});
-  document.querySelectorAll('.subs button').forEach(b=>b.classList.toggle('on',+b.dataset.track===k));}
-document.querySelectorAll('.subs button').forEach(b=>b.addEventListener('click',()=>setSubs(+b.dataset.track)));
-vid.textTracks.addEventListener('change',()=>{const k=[...vid.textTracks].findIndex(t=>t.mode==='showing');
-  document.querySelectorAll('.subs button').forEach(b=>b.classList.toggle('on',+b.dataset.track===k));});
-</script>
+      // Subtitle buttons; kept in step with the player's own CC menu
+      var vid = document.querySelector("video");
+      var buttons = document.querySelectorAll(".subs button");
+      function mark(k) {
+        buttons.forEach(function (b) { b.classList.toggle("on", +b.dataset.track === k); });
+      }
+      function setSubs(k) {
+        Array.prototype.forEach.call(vid.textTracks, function (t, i) { t.mode = (i === k) ? "showing" : "disabled"; });
+        mark(k);
+      }
+      buttons.forEach(function (b) { b.addEventListener("click", function () { setSubs(+b.dataset.track); }); });
+      vid.textTracks.addEventListener("change", function () {
+        mark(Array.prototype.findIndex.call(vid.textTracks, function (t) { return t.mode === "showing"; }));
+      });
+    })();
+  </script>
 </body>
 </html>
